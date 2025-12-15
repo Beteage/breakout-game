@@ -1,0 +1,34 @@
+{
+    "apple": {
+        "name": "Apple",
+        "description": "A shiny red apple. Restores health.",
+        "weight": 0.2,
+        "type": "consumable",
+        "effect": {
+            "health": 10
+        },
+        "rarity": "common"
+    },
+    "shiv": {
+        "name": "Makeshift Shiv",
+        "description": "A sharpened toothbrush. Crude but effective.",
+        "weight": 0.5,
+        "type": "weapon",
+        "damage": 5,
+        "rarity": "uncommon"
+    },
+    "keycard_blue": {
+        "name": "Blue Keycard",
+        "description": "Opens Level 1 security doors.",
+        "weight": 0.1,
+        "type": "key",
+        "rarity": "rare"
+    },
+    "scrap_metal": {
+        "name": "Scrap Metal",
+        "description": "Useful for crafting.",
+        "weight": 0.3,
+        "type": "material",
+        "rarity": "common"
+    }
+}

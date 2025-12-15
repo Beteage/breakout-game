@@ -1,0 +1,30 @@
+[
+    {
+        "id": "find_weapon",
+        "title": "Find a Weapon",
+        "description": "You need to arm yourself. Search the cellblock for a weapon.",
+        "giver": "cellmate_steve",
+        "objectives": {
+            "has_shiv": 1
+        },
+        "rewards": {
+            "reputation": {
+                "general_pop": 5
+            }
+        }
+    },
+    {
+        "id": "talk_to_jenkins",
+        "title": "Seek Old Man Jenkins",
+        "description": "Steve mentioned Old Man Jenkins knows about escape routes. Find him in the Yard.",
+        "giver": "cellmate_steve",
+        "objectives": {
+            "talked_to_jenkins": 1
+        },
+        "rewards": {
+            "reputation": {
+                "underground": 10
+            }
+        }
+    }
+]

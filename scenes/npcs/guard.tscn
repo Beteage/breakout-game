@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3 uid="uid://guard_npc_scene"]
+
+[ext_resource type="Script" path="res://scripts/npcs/guard_ai.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://icon.svg" id="2_icon"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(30, 60)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_vision"]
+points = PackedVector2Array(0, 0, 200, -60, 200, 60)
+
+[node name="Guard" type="CharacterBody2D"]
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_script")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(0.2, 0.2, 0.8, 1)
+texture = ExtResource("2_icon")
+scale = Vector2(0.2, 0.45)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_body")
+
+[node name="VisionCone" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VisionCone"]
+shape = SubResource("ConvexPolygonShape2D_vision")
+debug_color = Color(0.9, 0.9, 0, 0.1)
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+target_position = Vector2(200, 0)
+collision_mask = 3

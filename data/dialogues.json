@@ -1,0 +1,66 @@
+{
+    "cellmate_steve": {
+        "start": {
+            "text": "Hey fresh meat. Welcome to Broken Rock. You look lost.",
+            "options": [
+                {
+                    "text": "Who are you?",
+                    "next": "intro"
+                },
+                {
+                    "text": "Where am I?",
+                    "next": "location"
+                },
+                {
+                    "text": "Ignore him",
+                    "next": "end"
+                }
+            ]
+        },
+        "intro": {
+            "text": "Name's Steve. I run the laundry detail. Keep your nose clean and maybe I'll cut you a deal later.",
+            "options": [
+                {
+                    "text": "Good to know.",
+                    "next": "start"
+                },
+                {
+                    "text": "I need a way out.",
+                    "next": "escape_hint"
+                },
+                {
+                    "text": "Can you help me survive?",
+                    "next": "give_quest"
+                }
+            ]
+        },
+        "location": {
+            "text": "Cellblock C. The pit. Guards are tough here, unless you have coin.",
+            "options": [
+                {
+                    "text": "Thanks.",
+                    "next": "start"
+                }
+            ]
+        },
+        "escape_hint": {
+            "text": "Shhh! Are you crazy? Talk to Old Man Jenkins in the yard if you have a death wish.",
+            "options": [
+                {
+                    "text": "Got it.",
+                    "next": "end"
+                }
+            ]
+        },
+        "give_quest": {
+            "text": "First things first - you need protection. Find yourself a weapon. There's usually some makeshift stuff lying around.",
+            "action": "start_quest:find_weapon",
+            "options": [
+                {
+                    "text": "I'll look around.",
+                    "next": "end"
+                }
+            ]
+        }
+    }
+}
