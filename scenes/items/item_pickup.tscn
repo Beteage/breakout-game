@@ -16,5 +16,6 @@ modulate = Color(0, 1, 0, 1)
 texture = ExtResource("2_icon")
 scale = Vector2(0.15, 0.15)
 
+
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 shape = SubResource("CircleShape2D_pickup")
